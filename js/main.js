@@ -227,26 +227,6 @@ document.addEventListener("DOMContentLoaded", () => {
     render();
   }
 
-  // 6. Contact Form Validation
-  const form = document.getElementById("contact-form");
-  if (form) {
-    form.onsubmit = (e) => {
-      e.preventDefault();
-      const n = document.getElementById("f-name").value.trim();
-      const em = document.getElementById("f-email").value.trim();
-      const msg = document.getElementById("f-msg").value.trim();
-      const res = document.getElementById("form-res");
-      if (!n || !em || !msg) {
-        res.textContent = "Please complete all fields.";
-        res.style.color = "#ef4444";
-        return;
-      }
-      res.textContent = `Thank you, ${n}! Your message has been sent.`;
-      res.style.color = "var(--cyan)";
-      form.reset();
-    };
-  }
-
   // 7. Scroll & Back to Top
   const backBtn = document.getElementById("back-top");
   window.onscroll = () => {

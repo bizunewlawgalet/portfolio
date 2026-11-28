@@ -18,7 +18,7 @@ has no external framework or runtime dependency.
 - Skills filtering by category
 - Interactive Gebeta board game
 - Project details modal dialogs
-- Contact form validation
+- Contact form email delivery through FormSubmit
 - Back-to-top control
 
 ## Pages
@@ -57,6 +57,13 @@ No installation or build step is required.
 
 For the best experience, use a local development server when working on the
 project in an editor.
+
+## Contact Form Setup
+
+The contact form submits directly to `bizunew12@gmail.com` through
+[FormSubmit](https://formsubmit.co/). On the first submission, FormSubmit sends
+a confirmation email to that address. Confirm it (check spam if needed) to
+activate delivery; after that, new submissions are emailed to the inbox.
 
 ## Contact
 
