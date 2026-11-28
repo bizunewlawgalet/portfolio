@@ -10,8 +10,9 @@ has no external framework or runtime dependency.
 ## Features
 
 - Professional opening splash screen with the BL mark
-- Blue responsive navigation with numbered page links
-- Section-based navigation that displays one page at a time
+- Blue responsive anchor navigation
+- Continuous, scrollable sections with anchor navigation
+- Certificates and achievements section
 - Dark and light themes
 - Responsive layout for desktop and mobile screens
 - Animated role text on the Home page
@@ -21,17 +22,18 @@ has no external framework or runtime dependency.
 - Contact form email delivery through FormSubmit
 - Back-to-top control
 
-## Pages
+## Sections
 
 1. **Home**: Introduction, current role, profile image, and key statistics.
 2. **About**: Personal background, education, interests, goals, and values.
-3. **Services**: Web development, software maintenance, and hardware
-   maintenance capabilities.
-4. **Academic**: Computer Science education and coursework.
-5. **Skills**: Web, programming, and systems skills with category filters.
-6. **Projects**: Gebeta Game, Library Management System, Smart Restaurant
+3. **Skills**: Web, programming, and systems skills with category filters.
+4. **Projects**: Gebeta Game, Library Management System, Smart Restaurant
    System, and web and algorithm projects.
-7. **Contact**: Email, phone, GitHub, social information, and contact form.
+5. **Services**: Web development, software maintenance, and hardware
+   maintenance capabilities.
+6. **Academic**: Computer Science education and coursework.
+7. **Certificates**: A place to list earned certificates and course completions.
+8. **Contact**: Email, phone, GitHub, social information, and contact form.
 
 ## Project Structure
 

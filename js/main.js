@@ -37,33 +37,38 @@ document.addEventListener("DOMContentLoaded", () => {
   };
   const sections = document.querySelectorAll(".page-section[id]");
   const navLinks = navMenu.querySelectorAll("a");
-  const showSection = (sectionId, updateUrl = true) => {
-    const target = document.getElementById(sectionId) || document.getElementById("home");
-    sections.forEach((section) => {
-      const isActive = section === target;
-      section.classList.toggle("active", isActive);
-      section.setAttribute("aria-hidden", String(!isActive));
-    });
+  const setActiveNavLink = (sectionId) => {
     navLinks.forEach((link) => {
       const target = link.getAttribute("href").slice(1);
       link.classList.toggle("active", target === sectionId);
     });
-    window.scrollTo({ top: 0, behavior: "auto" });
-    if (updateUrl && window.location.hash !== `#${target.id}`) {
-      history.replaceState(null, "", `#${target.id}`);
-    }
+  };
+  const updateActiveNavLink = () => {
+    const headerHeight = document.querySelector(".header").offsetHeight;
+    let activeSection = sections[0];
+    sections.forEach((section) => {
+      if (section.getBoundingClientRect().top <= headerHeight + 80) {
+        activeSection = section;
+      }
+    });
+    setActiveNavLink(activeSection.id);
   };
   navLinks.forEach((link) => {
-    link.onclick = (event) => {
-      event.preventDefault();
-      showSection(link.getAttribute("href").slice(1));
+    link.onclick = () => {
+      setActiveNavLink(link.getAttribute("href").slice(1));
       navMenu.classList.remove("open");
       menuBtn.setAttribute("aria-expanded", "false");
       menuBtn.setAttribute("aria-label", "Open navigation menu");
     };
   });
-  window.addEventListener("hashchange", () => showSection(window.location.hash.slice(1), false));
-  showSection(window.location.hash.slice(1) || "home", false);
+  window.addEventListener("hashchange", () => {
+    const sectionId = window.location.hash.slice(1);
+    if (document.getElementById(sectionId)) setActiveNavLink(sectionId);
+  });
+  window.addEventListener("scroll", updateActiveNavLink, { passive: true });
+  const initialSection = document.getElementById(window.location.hash.slice(1));
+  if (initialSection) initialSection.scrollIntoView({ behavior: "auto" });
+  updateActiveNavLink();
 
   // 3. Typing Animation in Hero
   const roles = [
@@ -229,8 +234,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 7. Scroll & Back to Top
   const backBtn = document.getElementById("back-top");
-  window.onscroll = () => {
+  window.addEventListener("scroll", () => {
     backBtn.classList.toggle("show", window.scrollY > 300);
-  };
+  }, { passive: true });
   backBtn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
 });

@@ -194,14 +194,8 @@ img {
 .section {
   padding: 4.5rem 0;
 }
-.page-section:not(.active) {
-  display: none !important;
-}
-.page-section.active {
-  display: block !important;
-}
-.page-section.hero.active {
-  display: flex !important;
+.page-section {
+  scroll-margin-top: 6rem;
 }
 .text-center {
   text-align: center;
@@ -536,6 +530,251 @@ img {
   padding-left: 1.25rem;
   margin-bottom: 1.5rem;
 }
+.certificate-intro-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 1.75rem;
+}
+.certificate-intro-copy {
+  flex: 1;
+}
+.certificate-accent {
+  display: block;
+  width: 3.75rem;
+  height: 3px;
+  margin-bottom: 0.75rem;
+  border-radius: 3px;
+  background: var(--blue);
+}
+.certificate-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  line-height: 1.15;
+}
+.certificate-medal {
+  width: 2.7rem;
+  height: 3.15rem;
+  fill: var(--blue);
+  flex: 0 0 auto;
+}
+.certificate-medal-star {
+  fill: var(--bg-card);
+}
+.certificate-intro {
+  max-width: 780px;
+  margin-top: 0.85rem;
+  color: var(--text-sub);
+}
+.certificate-illustration {
+  width: clamp(130px, 22vw, 220px);
+  flex: 0 0 auto;
+  overflow: visible;
+}
+.certificate-illustration > circle {
+  fill: rgba(59, 130, 246, 0.1);
+}
+.certificate-cap {
+  fill: var(--blue);
+}
+.certificate-cap-tassel {
+  fill: none;
+  stroke: #fbbf24;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.certificate-diploma {
+  fill: var(--bg-card);
+  stroke: rgba(59, 130, 246, 0.2);
+  stroke-width: 2;
+}
+.certificate-ribbon {
+  fill: #ef654f;
+}
+.certificate-spark {
+  fill: none;
+  stroke: #38bdf8;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.certificate-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  min-height: 325px;
+  margin: 0;
+  padding: 1.25rem;
+  overflow: hidden;
+  border-color: rgba(59, 130, 246, 0.2);
+}
+.certificate-card::after {
+  position: absolute;
+  right: -8%;
+  bottom: -42px;
+  width: 75%;
+  height: 100px;
+  border-radius: 50% 50% 0 0;
+  background: rgba(59, 130, 246, 0.1);
+  content: "";
+  pointer-events: none;
+  transform: rotate(-8deg);
+}
+.certificate-card > * {
+  position: relative;
+  z-index: 1;
+}
+.certificate-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.certificate-card-heading h3 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+.certificate-provider-icon {
+  display: grid;
+  width: 3.25rem;
+  height: 3.25rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 0.75rem;
+  background: rgba(59, 130, 246, 0.12);
+  color: var(--blue);
+}
+.certificate-provider-icon svg {
+  width: 2rem;
+  height: 2rem;
+  fill: currentColor;
+}
+.certificate-provider,
+.certificate-items a {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.certificate-provider {
+  color: var(--text);
+}
+.certificate-provider span {
+  color: var(--blue);
+  font-size: 0.85em;
+}
+.certificate-card-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 100px;
+  align-items: center;
+  gap: 0.75rem;
+}
+.certificate-description {
+  color: var(--text-sub);
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+.certificate-brand-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: var(--blue);
+  text-align: center;
+}
+.certificate-brand-symbol {
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: -0.08em;
+  line-height: 1.1;
+}
+.certificate-brand-mark strong {
+  color: var(--text);
+  font-size: 0.9rem;
+}
+.certificate-brand-mark small {
+  color: var(--text-sub);
+  font-size: 0.6rem;
+  letter-spacing: 0.12em;
+}
+.certificate-brand-mark-eshe .certificate-brand-symbol {
+  font-size: 1.2rem;
+}
+.certificate-brand-mark-eshe small {
+  color: var(--blue);
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+}
+.certificate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+.certificate-items {
+  display: grid;
+  gap: 0.35rem;
+  margin: auto 0 0;
+  list-style: none;
+}
+.certificate-items a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--blue);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.certificate-number {
+  display: inline-grid;
+  width: 1.15rem;
+  height: 1.15rem;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #fff;
+  font-size: 0.7rem;
+  line-height: 1;
+  text-decoration: none;
+}
+.certificate-link-icon {
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+.certificate-items a:focus-visible,
+.certificate-provider:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 3px;
+}
+@media (max-width: 768px) {
+  .certificate-grid {
+    grid-template-columns: 1fr;
+  }
+  .certificate-illustration {
+    width: 150px;
+  }
+}
+@media (max-width: 520px) {
+  .certificate-intro-row {
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  .certificate-illustration {
+    width: 90px;
+    margin-top: 2rem;
+  }
+  .certificate-heading {
+    gap: 0.35rem;
+    font-size: clamp(1.7rem, 8vw, 2.1rem);
+  }
+  .certificate-medal {
+    width: 2rem;
+    height: 2.4rem;
+  }
+  .certificate-card-content {
+    grid-template-columns: minmax(0, 1fr) 76px;
+  }
+}
 .contact-item {
   display: flex;
   align-items: center;
@@ -680,14 +919,7 @@ img {
 }
 
 /* Responsive */
-@media (max-width: 768px) {
-  .grid-2 {
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
-  .hero-desc {
-    margin: 1rem auto 1.75rem;
-  }
+@media (max-width: 1100px) {
   .nav-links {
     position: fixed;
     top: 68px;
@@ -710,19 +942,22 @@ img {
     justify-content: flex-start;
     border-radius: 0;
   }
-  .nav-icon {
-    display: block;
-    width: 1.25rem;
-    height: 1.25rem;
-    flex: 0 0 1.25rem;
-  }
   .nav-actions {
     margin-left: auto;
   }
-  .logo {
-    font-size: 1.05rem;
-  }
   .menu-btn {
     display: block;
+  }
+}
+@media (max-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero-desc {
+    margin: 1rem auto 1.75rem;
+  }
+  .logo {
+    font-size: 1.05rem;
   }
 }
