@@ -55,7 +55,8 @@ document.addEventListener("DOMContentLoaded", () => {
   };
   navLinks.forEach((link) => {
     link.onclick = () => {
-      setActiveNavLink(link.getAttribute("href").slice(1));
+      const href = link.getAttribute("href");
+      if (href.startsWith("#")) setActiveNavLink(href.slice(1));
       navMenu.classList.remove("open");
       menuBtn.setAttribute("aria-expanded", "false");
       menuBtn.setAttribute("aria-label", "Open navigation menu");
@@ -112,7 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
     };
   });
 
-  
+
   // 5. Interactive Modal (Gebeta Mancala & Project Details)
   const modal = document.getElementById("modal");
   const mTitle = document.getElementById("modal-title");

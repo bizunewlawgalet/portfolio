@@ -29,11 +29,9 @@ has no external framework or runtime dependency.
 3. **Skills**: Web, programming, and systems skills with category filters.
 4. **Projects**: Gebeta Game, Library Management System, Smart Restaurant
    System, and web and algorithm projects.
-5. **Services**: Web development, software maintenance, and hardware
-   maintenance capabilities.
-6. **Academic**: Computer Science education and coursework.
-7. **Certificates**: A place to list earned certificates and course completions.
-8. **Contact**: Email, phone, GitHub, social information, and contact form.
+5. **Academic**: Computer Science education and coursework.
+6. **Certificates**: A place to list earned certificates and course completions.
+7. **Contact**: Email, phone, GitHub, social information, and contact form.
 
 ## Project Structure
 
